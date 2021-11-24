@@ -1,4 +1,3 @@
-Welcome to the Book_Trader_nodejs wiki!
 An online Book trader's library software project that acts as a central
 database containing various books in stocks along with their title, author and
 cost. This project is a website that acts as a central books store. Where users
